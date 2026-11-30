@@ -1,33 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Apoorva Bhardwaj — Developer</title>
-
+  <title>Apoorva Bhardwaj — Computer Science, Cloud &amp; Security</title>
+  <meta name="description" content="Apoorva Bhardwaj is a computer science student building software for identity, cloud systems and data. Explore VaultAuth SSO, F1 Analytics and other projects." />
+  <meta name="theme-color" content="#0A0C10" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Apoorva Bhardwaj — Computer Science, Cloud &amp; Security" />
+  <meta property="og:description" content="Projects in identity, cloud systems and data by Apoorva Bhardwaj." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A0C10'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23F6821F'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div id="loader">
-    <div class="loader-number">00</div>
+  <div id="loader" aria-hidden="true">
+    <div class="loader-mark">AB<span>.</span></div>
     <div class="loader-line"></div>
-    <p>INITIALIZING EXPERIENCE</p>
+    <p>Initializing portfolio</p>
   </div>
 
-  <div class="cursor"></div>
-  <div class="cursor-outline"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-outline" aria-hidden="true"></div>
 
-  <canvas id="space"></canvas>
-
-  <div class="noise"></div>
+  <canvas id="space" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
 
   <header class="navbar">
-    <a href="#home" class="logo magnetic">AB<span>.</span></a>
+    <a href="#home" class="logo magnetic" aria-label="Apoorva Bhardwaj, back to home">AB<span>.</span></a>
 
-    <nav>
+    <nav id="nav" aria-label="Main navigation">
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#work">Work</a>
@@ -35,337 +41,174 @@
       <a href="#contact">Contact</a>
     </nav>
 
-    <a href="#contact" class="nav-contact magnetic">
-      Let's Talk ↗
-    </a>
+    <div class="nav-actions">
+      <span class="availability"><i aria-hidden="true"></i>Open to internships</span>
+      <a href="#contact" class="nav-contact magnetic">Let's talk</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
   </header>
 
-  <main>
-
-    <div id="scroll-space">
-      <section class="scroll-anchor" id="home-anchor"></section>
-      <section class="scroll-anchor" id="about-anchor"></section>
-      <section class="scroll-anchor" id="work-anchor"></section>
-      <section class="scroll-anchor" id="skills-anchor"></section>
-      <section class="scroll-anchor" id="contact-anchor"></section>
+  <main id="main">
+    <!-- One chapter per section: read phase, then a short transition phase -->
+    <div id="scroll-space" aria-hidden="true">
+      <div class="scroll-chapter" data-index="0"></div>
+      <div class="scroll-chapter" data-index="1"></div>
+      <div class="scroll-chapter" data-index="2"></div>
+      <div class="scroll-chapter" data-index="3"></div>
+      <div class="scroll-chapter" data-index="4"></div>
     </div>
 
     <div id="world">
       <div id="stage">
 
-        <section class="scene-panel" data-index="0" id="home">
-
-          <div class="panel-number">01 / 05</div>
-
-          <div class="hero-content">
-            <p class="eyebrow">CLOUD & BIG DATA ENGINEER</p>
-
-            <h1>
-              Building
-              <span>digital</span>
-              experiences.
-            </h1>
-
-            <p class="hero-description">
-              First-year B.Tech student exploring software engineering,
-              cloud computing, artificial intelligence, and data.
-            </p>
-
-            <div class="hero-actions">
-              <a href="#work" class="button magnetic">
-                Explore Work <span>↗</span>
-              </a>
-
-              <a href="#contact" class="text-link magnetic">
-                Get in touch ↗
-              </a>
+        <section class="scene-panel" data-index="0" id="home" aria-labelledby="homeTitle">
+          <div class="section-index">01 / 05</div>
+          <div class="panel-inner">
+            <div class="hero-content">
+              <p class="eyebrow">Computer science student focused on cloud and data</p>
+              <h1 id="homeTitle">Apoorva<br />Bhardwaj<i class="h1-dot" aria-hidden="true"></i></h1>
+              <p class="hero-description">I build software for identity, cloud systems and data. Recently I led the frontend and client security for VaultAuth SSO, a zero-trust sign-on platform.</p>
+              <div class="hero-actions">
+                <a href="#work" class="button magnetic">See the work</a>
+                <a href="#contact" class="text-link magnetic">Get in touch</a>
+              </div>
             </div>
           </div>
-
-          <div class="hero-side">
-            <div class="orbit"></div>
-            <p>SCROLL TO<br />ENTER THE SYSTEM ↓</p>
+          <div class="hero-side" aria-hidden="true">
+            <div class="orbit"><span></span></div>
+            <p>Scroll to read<br />then travel ↓</p>
           </div>
-
-          <div class="panel-footer">
-            <span>BASED IN BENGALURU, INDIA</span>
-            <span>AVAILABLE FOR OPPORTUNITIES</span>
-          </div>
-
         </section>
 
-        <section class="scene-panel" data-index="1" id="about">
+        <section class="scene-panel" data-index="1" id="about" aria-labelledby="aboutTitle">
+          <div class="section-index">02 / 05</div>
+          <div class="panel-inner">
+            <div class="section-content">
+              <p class="eyebrow">About</p>
+              <h2 id="aboutTitle">I like understanding how things work.</h2>
+              <div class="about-grid">
+                <p class="large-text">I turn complex systems into practical software, and care about the details that make it trustworthy.</p>
+                <div class="about-details">
+                  <p>I'm a B.Tech computer science student at Polaris School of Technology, Bengaluru, specializing in cloud and big data.</p>
+                  <p>My interests span identity and security, data analytics, AI integrations, astronomy and Formula 1 technology.</p>
+                  <dl class="facts">
+                    <div><dt>Focus</dt><dd>Software engineering and cloud security</dd></div>
+                    <div><dt>Now</dt><dd>Building VaultAuth, open to internships</dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
-          <div class="panel-number">02 / 05</div>
+        <section class="scene-panel" data-index="2" id="work" aria-labelledby="workTitle">
+          <div class="section-index">03 / 05</div>
+          <div class="panel-inner">
+            <div class="section-content">
+              <p class="eyebrow">Selected work</p>
+              <h2 id="workTitle">Projects I've built.</h2>
 
-          <div class="section-content">
-
-            <p class="eyebrow">A LITTLE ABOUT ME</p>
-
-            <h2>
-              Curiosity
-              <span>drives</span>
-              everything.
-            </h2>
-
-            <div class="about-grid">
-
-              <p class="large-text">
-                I enjoy understanding how complex systems work and
-                transforming ideas into practical digital products.
-              </p>
-
-              <div class="about-details">
-                <p>
-                  Currently pursuing B.Tech in Computer Science with
-                  a specialization in Cloud & Big Data from Polaris 
-                  School of Technology, Bengaluru.
-                </p>
-
-                <p>
-                  My interests include backend engineering, data
-                  analytics, Astronomy, Physics, AI integrations, 
-                  and Formula 1 technology.
-                </p>
-
-                <a
-                  href="https://github.com/ABhardwaj28"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-link magnetic"
-                >
-                  GitHub Profile ↗
+              <div class="projects">
+                <a href="https://vaultauth.proplays2312.eu.org" target="_blank" rel="noopener noreferrer" class="project-card featured magnetic">
+                  <div class="project-top"><span>01</span><span>Featured · Frontend and client security</span></div>
+                  <h3>VaultAuth SSO</h3>
+                  <p>Enterprise zero-trust sign-on with mandatory MFA, opaque sessions, live session control and admin governance. I led the frontend on a two-person build.</p>
+                  <div class="tags"><span>React 18</span><span>TypeScript</span><span>FastAPI</span><span>OIDC</span></div>
+                  <div class="project-bottom"><span>Open project</span><span class="project-arrow" aria-hidden="true">↗</span></div>
                 </a>
+
+                <a href="https://abhardwaj28.github.io/F1-telemetery-site/" target="_blank" rel="noopener noreferrer" class="project-card magnetic">
+                  <div class="project-top"><span>02</span><span>Python / FastF1 / Full-stack</span></div>
+                  <h3>F1 Analytics Dashboard</h3>
+                  <p>Telemetry, driver comparisons, circuit data and performance visualizations for Formula 1.</p>
+                  <div class="tags"><span>Python</span><span>FastF1</span><span>Streamlit</span></div>
+                  <div class="project-bottom"><span>Open project</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+                </a>
+
+                <a href="https://github.com/ABhardwaj28/Space-Chatbot" target="_blank" rel="noopener noreferrer" class="project-card magnetic">
+                  <div class="project-top"><span>03</span><span>Dialogflow / Python / Full-stack</span></div>
+                  <h3>Space Chatbot</h3>
+                  <p>A chatbot about space and what Mars would feel like, built with Anushka Mittal (NTU, Singapore).</p>
+                  <div class="tags"><span>Dialogflow</span><span>Python</span></div>
+                  <div class="project-bottom"><span>Open project</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+                </a>
+
+                <div class="project-card">
+                  <div class="project-top"><span>04</span><span>Python / Tkinter / NumPy</span></div>
+                  <h3>Diffraction Simulation</h3>
+                  <p>An interactive simulation exploring diffraction patterns and estimating hair thickness.</p>
+                  <div class="tags"><span>Python</span><span>Tkinter</span><span>Matplotlib</span></div>
+                  <div class="project-bottom"><span>Python / NumPy / Matplotlib</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+                </div>
               </div>
-
             </div>
-
           </div>
-
-          <div class="panel-footer">
-            <span>LEARNING EVERY DAY</span>
-            <span>01 — ABOUT</span>
-          </div>
-
         </section>
 
-        <section class="scene-panel" data-index="2" id="work">
-
-          <div class="panel-number">03 / 05</div>
-
-          <div class="section-content">
-
-            <p class="eyebrow">SELECTED PROJECTS</p>
-
-            <h2>
-              Ideas
-              <span>turned</span>
-              into systems.
-            </h2>
-
-            <div class="projects">
-
-              <a
-                href="https://abhardwaj28.github.io/F1-telemetery-site/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-card magnetic"
-              >
-                <div class="project-top">
+        <section class="scene-panel" data-index="3" id="skills" aria-labelledby="skillsTitle">
+          <div class="section-index">04 / 05</div>
+          <div class="panel-inner">
+            <div class="section-content">
+              <p class="eyebrow">Technical toolkit</p>
+              <h2 id="skillsTitle">Always learning something new.</h2>
+              <div class="skills-grid">
+                <div class="skill-group">
                   <span>01</span>
-                  <span>PYTHON / FASTF1 / FULL_STACK</span>
+                  <h3>Languages</h3>
+                  <p>Python — HackerRank Gold</p>
+                  <p>JavaScript</p>
+                  <p>SQL</p>
+                  <p>HTML / CSS</p>
                 </div>
-
-                <h3>F1 Analytics Dashboard</h3>
-
-                <p>
-                  A Formula 1 data analytics dashboard featuring
-                  telemetry, driver comparisons, circuit data,
-                  and performance visualizations.
-                </p>
-
-                <div class="project-bottom">
-                  <span>VIEW PROJECT</span>
-                  <span>↗</span>
-                </div>
-              </a>
-
-              <a
-                href="https://github.com/ABhardwaj28/Space-Chatbot"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-card magnetic"
-              >
-                <div class="project-top">
+                <div class="skill-group">
                   <span>02</span>
-                  <span>DIALOGFLOW-CONSOLE / FULL-STACK / PYTHON</span>
+                  <h3>Frameworks &amp; tools</h3>
+                  <p>React and TypeScript</p>
+                  <p>Streamlit and FastF1</p>
+                  <p>Docker</p>
+                  <p>Git and GitHub</p>
                 </div>
-
-                <h3>Space Chatbot</h3>
-
-                <p>
-                  A space-chatbot that can answer all 
-                  your answers about space, tell you what 
-                  mars would feel like. Developed in collaboration
-                  with Anushka Mittal (NTU ,sg).
-                </p>
-
-                <div class="project-bottom">
-                  <span>VIEW PROJECT</span>
-                  <span>↗</span>
-                </div>
-              </a>
-
-              <div class="project-card">
-                <div class="project-top">
+                <div class="skill-group">
                   <span>03</span>
-                  <span>PYTHON / TKINTER / NUMPY / MATPLOTLIB</span>
+                  <h3>Systems &amp; data</h3>
+                  <p>FastAPI and PostgreSQL</p>
+                  <p>OIDC, PKCE and MFA</p>
+                  <p>Argon2id and RBAC</p>
+                  <p>Three.js and WebGL</p>
                 </div>
-
-                <h3>Diffraction Simulation</h3>
-
-                <p>
-                  A Python-based simulation exploring diffraction
-                  patterns and estimating hair thickness through
-                  an interactive interface.
-                </p>
-
-                <div class="project-bottom">
-                  <span>VIEW PROJECT</span>
-                  <span>↗</span>
+                <div class="skill-group">
+                  <span>04</span>
+                  <h3>Interests</h3>
+                  <p>Cloud computing</p>
+                  <p>Data analytics and AI</p>
+                  <p>Astronomy and physics</p>
+                  <p>Formula 1 technology</p>
                 </div>
               </div>
-
             </div>
-
           </div>
-
-          <div class="panel-footer">
-            <span>BUILD. TEST. ITERATE.</span>
-            <span>02 — WORK</span>
-          </div>
-
         </section>
 
-        <section class="scene-panel" data-index="3" id="skills">
-
-          <div class="panel-number">04 / 05</div>
-
-          <div class="section-content">
-
-            <p class="eyebrow">TECHNICAL TOOLKIT</p>
-
-            <h2>
-              Always
-              <span>learning</span>
-              something new.
-            </h2>
-
-            <div class="skills-grid">
-
-              <div class="skill-group">
-                <span>01</span>
-                <h3>Languages</h3>
-                <p>Python [Gold Badge on Hackerrank]</p>
-                <p>JavaScript</p>
-                <p>SQL</p>
-                <p>HTML / CSS</p>
+        <section class="scene-panel" data-index="4" id="contact" aria-labelledby="contactTitle">
+          <div class="section-index">05 / 05</div>
+          <div class="panel-inner">
+            <div class="contact-content">
+              <p class="eyebrow">Contact</p>
+              <h2 id="contactTitle">Let's build something.</h2>
+              <p class="contact-description">Open to internships, collaborations and interesting technical projects.</p>
+              <a href="mailto:bhardwajapoorva2848@gmail.com" class="contact-email magnetic">bhardwajapoorva2848@gmail.com</a>
+              <div class="social-links">
+                <a href="https://github.com/ABhardwaj28" target="_blank" rel="noopener noreferrer" class="magnetic">GitHub</a>
+                <a href="https://www.linkedin.com/in/apoorvaabhardwaj28/" target="_blank" rel="noopener noreferrer" class="magnetic">LinkedIn</a>
               </div>
-
-              <div class="skill-group">
-                <span>02</span>
-                <h3>Technologies</h3>
-                <p>Streamlit</p>
-                <p>FastF1</p>
-                <p>Git & GitHub</p>
-                <p>Docker</p>
-              </div>
-
-              <div class="skill-group">
-                <span>03</span>
-                <h3>Interests</h3>
-                <p>Cloud Computing</p>
-                <p>Artificial Intelligence</p>
-                <p>Data Analytics</p>
-                <p>Open Source</p>
-              </div>
-
             </div>
-
           </div>
-
-          <div class="panel-footer">
-            <span>PROGRESS OVER PERFECTION</span>
-            <span>03 — SKILLS</span>
-          </div>
-
-        </section>
-
-        <section class="scene-panel" data-index="4" id="contact">
-
-          <div class="panel-number">05 / 05</div>
-
-          <div class="contact-content">
-
-            <p class="eyebrow">HAVE AN IDEA?</p>
-
-            <h2>
-              Let's build
-              <span>something</span>
-              meaningful.
-            </h2>
-
-            <p class="contact-description">
-              Open to learning opportunities, collaborations,
-              internships, and interesting technical projects.
-            </p>
-
-            <a
-              href="mailto:bhardwajapoorva2848@gmail.com"
-              class="contact-email magnetic"
-            >
-              bhardwajapoorva2848@gmail.com ↗
-            </a>
-
-            <div class="social-links">
-
-              <a
-                href="https://github.com/ABhardwaj28"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="magnetic"
-              >
-                GitHub ↗
-              </a>
-
-              <a
-                href="https://www.linkedin.com/in/apoorvabhardwaj28/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="magnetic"
-              >
-                LinkedIn ↗
-              </a>
-
-            </div>
-
-          </div>
-
-          <div class="panel-footer">
-            <span>#OPENTOWORK</span>
-            <span>© 2026 APOORVA BHARDWAJ</span>
-          </div>
-
         </section>
 
       </div>
     </div>
-
   </main>
 
-  <div class="flight-overlay"></div>
-
   <script src="script.js"></script>
-
 </body>
 </html>
